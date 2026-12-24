@@ -1,0 +1,104 @@
+body{
+    background-color:#050805;
+    color:#39FF14;
+}
+
+header{
+    background-color:#0B1F0E;
+    padding:25px;
+    text-align:center;
+    border-bottom:2px solid #39FF14;
+}
+
+header h1{
+    color:#39FF14;
+    text-shadow:0 0 10px #39FF14;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    background-color:#0B1F0E;
+}
+nav a{
+    text-decoration:none;
+    color:#39FF14;
+    font-weight:bold;
+    border:1px solid #39FF14;
+    padding: 8px 16px;
+    border-radius:4px;
+    transition: 0.3s;
+}
+nav a:hover{
+        background-color: #39FF14;
+        color: #050805;
+        box-shadow: 0 0 10px #39FF14;
+          
+}
+
+main{
+    max-width:1000px;
+    margin:30px auto;
+    padding:25px;
+}
+
+main p,main li{
+        font-family:Arial, Helvetica, sans-serif;
+        font-size:17px;
+        line-height: 1.6;
+        color:#D6E5D6;
+         margin-bottom: 8px;
+}
+
+main h2 {
+    font-family: "Courier New", monospace;
+    color: #39FF14;
+    font-size: 26px;
+    text-shadow: 0 0 8px #39FF14;
+    margin-bottom: 20px;
+}
+
+
+main h3{
+    font-family: "Courier New", monospace;
+    color: #39FF14;
+    font-size: 21px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+main h4{
+     font-family: "Courier New", monospace;
+    color: #A3FF9E;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+main h5{
+     font-family: "Courier New", monospace;
+    color: #A3FF9E;
+    font-size: 17px;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+main ul{
+    padding-left: 30px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    list-style-type: square;
+}
+
+main iframe{
+     width: 100%;
+    max-width: 800px;
+    height: 450px;
+    border: 2px solid #39FF14;
+    border-radius: 8px;
+    box-shadow: 0 0 12px #39FF14;
+    display: block;
+    margin: 20px auto;
+}
